@@ -49,6 +49,14 @@ flowchart LR
         Reg1 -->|"Dedicated Financial Leased Line<br/>金融專線對接"| Clearing["Local Clearing Network (e.g., NPCI / UPI)<br/>當地清算網路與合作銀行"]
         Reg2 -.->|"Standby Clearing Link<br/>備援清算專線"| Clearing
     end
+```
+
+* **Multi-PoP Edge Redundancy / 邊緣多節點冗餘：**  
+  If a local Edge PoP or regional telecom carrier link degrades, Anycast routing automatically shifts payment requests to another healthy domestic Edge PoP, preserving low-latency private backbone transit inside the country.  
+  若某個城市的 Edge PoP 或本地電信商線路異常，Anycast 路由會自動將用戶請求導向境內另一個健康的 Edge PoP，維持「冷土豆」高品質私有骨幹傳輸，同時嚴守資料不出境紅線。
+* **Local Clearing & Partner Bank Peering / 本地清算網路與合作銀行專線對接：**  
+  Payment processing nodes connect directly via dedicated redundant circuits to local clearing rails (e.g., **NPCI / UPI** in India or **PayNow** in Singapore) and Partner Sponsor Banks (PSP Banks).  
+  支付處理節點透過冗餘金融專線直接對接當地清算網路（如印度的 **NPCI / UPI** 或新加坡的 **PayNow**）及合作收單銀行（PSP Banks）。
 
 ---
 
@@ -123,4 +131,6 @@ Because Alphabet does not disclose standalone country-by-country P&L figures for
   Dynamic SDN routing (B4/Orion) and distributed databases solve the *engineering* problem of high availability, while hard data boundaries, automated guardrails, and formal audit trails solve the *regulatory* problem of provable compliance.  
   動態 SDN 路由與分散式資料庫解決了高可用性的**「工程問題」**；而嚴格的資料主權邊界、自動化政策防呆與正式稽核紀錄，則解決了可證明合規性的**「監管問題」**。
 * **Amortize Physical CapEx; Automate Compliance OpEx / 攤平實體資本支出，自動化合規維運成本：**  
-  Shared cloud regions allow regulated workloads to benefit from hyperscale infrastructure economics, while automating policy enforcement and DR audit evidence prevents compliance overhead from scaling linearly with transaction volume.
+  Shared cloud regions allow regulated workloads to benefit from hyperscale infrastructure economics, while automating policy enforcement and DR audit evidence prevents compliance overhead from scaling linearly with transaction volume.  
+  透過共用雲端區域讓受監管業務享有超大規模基建的攤提優勢，同時將政策防呆與 DR 稽核證據自動化，避免合規成本隨交易量線性暴增。
+
