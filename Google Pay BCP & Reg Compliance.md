@@ -50,6 +50,8 @@ flowchart LR
         Reg2 -.->|"Standby Clearing Link<br/>備援清算專線"| Clearing
     end
 
+---
+
 ## 3. High-Utilization WAN vs. BCP: How SDN Protects Critical Payment Traffic
 ## 三、 高利用率骨幹網下的 BCP 機制：SDN 如何保住關鍵支付流量
 
