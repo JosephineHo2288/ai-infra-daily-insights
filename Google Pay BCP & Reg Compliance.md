@@ -2,9 +2,7 @@
 # Google Pay：高可用業務連續性（BCP/DR）與金融監管合規架構筆記
 
 **Date / 日期:** 2026-12-03  
-**Context / 背景:** Architectural synthesis on how Google Pay achieves full redundancy (BCP/DR) under strict payment data localization regulations (e.g., RBI in India, MAS in Singapore), how dynamic cloud networks produce formal audit trails for financial regulators, and the operational cost vs. commercial unit economics across India and Singapore. 
-
-剖析 Google Pay 如何在嚴格支付資料在地化法規（如印度央行 RBI、新加坡金管局 MAS）下實現完全冗餘（BCP/DR）、動態雲端網路如何向金融監管產出正式稽核證據鏈，以及在印度與新加坡市場的維運成本結構與商業變現邏輯。
+**Context / 背景:** Architectural synthesis on how Google Pay achieves full redundancy (BCP/DR) under strict payment data localization regulations (e.g., RBI in India, MAS in Singapore), how dynamic cloud networks produce formal audit trails for financial regulators, and the operational cost vs. commercial unit economics across India and Singapore. / 剖析 Google Pay 如何在嚴格支付資料在地化法規（如印度央行 RBI、新加坡金管局 MAS）下實現完全冗餘（BCP/DR）、動態雲端網路如何向金融監管產出正式稽核證據鏈，以及在印度與新加坡市場的維運成本結構與商業變現邏輯。
 
 ---
 
@@ -42,7 +40,15 @@ While Google’s global network uses **Cold Potato Routing** to ingest user traf
 ```mermaid
 flowchart LR
     User["End User (Mobile App)<br/>終端支付用戶"] -->|"Anycast Ingress<br/>就近接入"| PoP1["Local Edge PoP A (Primary)<br/>境內邊緣節點 A（主用）"]
-    User -.->|"Automatic Failover<br/>節點異常自動切換"| PoP2["Local Edge PoP B (Backup)<br/>境內邊緣節點 B（備援）
+    User -.->|"Automatic Failover<br/>節點異常自動切換"| PoP2["Local Edge PoP B (Backup)<br/>境內邊緣節點 B（備援）"]
+    
+    subgraph SovereignBoundary["Sovereign Data & Network Boundary (e.g., India) / 國家主權資料與網路邊界"]
+        PoP1 -->|"Private Domestic Backbone<br/>境內私有骨幹"| Reg1["Primary Region (Mumbai / asia-south1)<br/>主用區域：多 AZ 同步寫入"]
+        PoP2 -->|"Private Domestic Backbone<br/>境內私有骨幹"| Reg2["DR Region (Delhi / asia-south2)<br/>備援區域：熱備援同步"]
+        Reg1 <-->|"Synchronous Replication (RPO ≈ 0)<br/>跨城即時同步複製"| Reg2
+        Reg1 -->|"Dedicated Financial Leased Line<br/>金融專線對接"| Clearing["Local Clearing Network (e.g., NPCI / UPI)<br/>當地清算網路與合作銀行"]
+        Reg2 -.->|"Standby Clearing Link<br/>備援清算專線"| Clearing
+    end
 
 ## 3. High-Utilization WAN vs. BCP: How SDN Protects Critical Payment Traffic
 ## 三、 高利用率骨幹網下的 BCP 機制：SDN 如何保住關鍵支付流量
