@@ -1,92 +1,68 @@
 ---
-title: "The SIJORI Compute Spillover Trilogy: What Batam Protests, Google’s TNB Clean Energy Deal, and the Schneider–Veolia Alliance Reveal About AI Infrastructure Delivery / 新柔巴算力三角三重奏：從巴淡島抗議、Google 簽約大馬國能到施耐德聯手威立雅，看懂 AI 基建交付的「水電生存戰」"
+title: "SIJORI (Singapore–Johor–Batam) Compute Growth Triangle: Power, Water, Liquid Cooling & Coupled Delivery Boundaries / 新柔巴算力成長三角：電力、水資源、液冷與耦合交付邊界"
 date: 2026-12-09
-tags: [AI Infrastructure, Data Center, Liquid Cooling, SIJORI, TPM, Sustainability, Energy & Water]
+tags: [SIJORI, Data Center, Liquid Cooling, Power & Water, TPM, AI Infrastructure]
 ---
 
-# The SIJORI Compute Spillover Trilogy: What Batam Protests, Google’s TNB Clean Energy Deal, and the Schneider–Veolia Alliance Reveal About AI Infrastructure Delivery
-# 新柔巴算力三角三重奏：從巴淡島抗議、Google 簽約大馬國能到施耐德聯手威立雅，看懂 AI 基建交付的「水電生存戰」
-
----
-
-## 1. Introduction: Three Mirrors of AI Compute Spillover / 引言：算力外溢後的「三面鏡子」
-
-Over the past few years, Singapore's tight land and power boundaries have pushed massive AI compute demand outward—north into Johor, Malaysia, and south into Batam, Indonesia—shaping the high-profile SIJORI (Singapore–Johor–Batam) compute growth triangle.
-
-過去幾年，新加坡受限於土地面積與能源供給上限，將龐大的 AI 算力需求往外推——向北外溢至馬來西亞柔佛（Johor），向南延伸至印尼巴淡島（Batam），形成了全球矚目的「新柔巴（SIJORI）算力成長三角」。
-
-Many assume compute spillover is simply a logistics and fiber exercise: ship the racks, light up the subsea cables, and go live. Yet three industry developments emerging in late 2026 act as three mirrors reflecting the real physical bottlenecks of hyperscale deployment in Southeast Asia:
-* Community protests in Batam, Indonesia, where local residents pushed back as data center expansions strained municipal water and power supplies.
-* Google's clean energy agreement with Malaysia's Tenaga Nasional Berhad (TNB), locking in long-term renewable electricity through direct partnership with the national utility giant.
-* The Schneider Electric–Veolia liquid cooling alliance, pairing power and cooling hardware expertise with global water and environmental services to roll out lifecycle fluid management ahead of broader industry adoption in 2027.
-
-許多人以為，算力外溢不過是「把伺服器機櫃運過去、把海底光纖接通」的工程問題。然而，2026 年底接連浮現的三則產業新聞，卻像三面鏡子，照出了超大規模資料中心（Hyperscale Data Center）在東南亞落地的真實瓶頸：
-* 印尼巴淡島傳出居民抗議，當地社區走上街頭，抗議資料中心擴張排擠了原本就吃緊的民生用水與電力供應。
-* Google 與馬來西亞國家能源公司（TNB）達成清潔能源協議，透過與國家級電網巨頭直接合作，為馬來西亞資料中心鎖定長期綠電供應。
-* 施耐德電機（Schneider Electric）宣布與威立雅（Veolia）結盟，能源管理與冷卻設備巨頭聯手全球水務環境服務龍頭，計畫在 2027 年全面推廣液冷系統的「全生命週期流體管理」。
-
-Viewed together, these three stories tell one unified truth: as AI racks push past thermal and resource limits, project success no longer hinges solely on securing GPUs—it depends on winning an "inner and outer loop" battle across external resource/community governance and internal lifecycle fluid operations.
-
-把這三件事並排放在一起看，你會發現它們根本是同一個故事的三個切面：當 AI 算力突破物理密度極限時，真正決定專案生死的不再只是買不買得到 GPU，而是能不能同時打贏「外部資源與社區關係」以及「內部全生命週期流體維運」的內外雙環戰役。
+# SIJORI (Singapore–Johor–Batam) Compute Growth Triangle: Power, Water, Liquid Cooling & Coupled Delivery Boundaries
+# 新柔巴算力成長三角：電力、水資源、液冷與耦合交付邊界
 
 ---
 
-## 2. The Outer Loop (Batam vs. Malaysia): Without Power, Water, and Social License, Racks Never Power On / 外部戰場（巴淡島 vs. 馬來西亞）：沒有水電與社會許可，機櫃根本通不了電
+## 1. Deep Observation | 深度觀察
 
-From a Technical Program Management (TPM) perspective, site-selection criteria are undergoing a structural reset. Traditionally, teams prioritized land acquisition, fiber latency, and power tariffs. Across emerging Southeast Asian compute hubs, however, municipal water capacity, grid resilience, and community social license have shifted from background context to hard constraints sitting directly on the critical path.
+### Underlying Logic & Trends / 背後邏輯與趨勢
+When AI compute demand spills outward from Singapore into Batam and Johor across the SIJORI growth triangle, the real bottleneck is rarely a single isolated metric—it is how power availability, water/cooling constraints, and physical delivery timelines interact. Just as opening a restaurant in a busy neighborhood depends on whether the local water main, electrical panel, and kitchen ventilation can handle peak dinner rush at the same time, scaling AI infrastructure depends on aligning external resource/permitting gates with internal cooling, fluid, and commissioning discipline.
 
-從大型基礎設施專案管理（Technical Program Management, TPM）的視角來看，資料中心選址的評估邏輯正在發生劇烈洗牌。過去我們看土地取得、光纖延遲（Latency）與電價；但在東南亞這類新興算力樞紐，區域自來水管網餘裕、電網承載力與社區的「社會許可（Social License）」，已經從背景條件變成會直接卡死關鍵路徑（Critical Path）的硬約束。
+當 AI 算力需求從新加坡往柔佛、巴淡島組成的「新柔巴（SIJORI）算力成長三角」外溢時，真正的瓶頸往往不是單一數字，而是供電、水資源與冷卻、以及現場交付節奏彼此牽動後的結果。就像在熱鬧商圈開一間餐廳，出餐順不順不只看廚師手藝，還得看自來水壓、配電盤與排煙系統能不能在尖峰時段同時撐住；算力擴建也是如此，外部水電與合規關卡必須跟內部的冷卻、流體與調試紀律對齊。
 
-The Batam protests serve as a stark warning: when data center buildouts outpace local civic infrastructure, operators risk losing not just sustainability scores, but their social license to operate—stalling equipment delivery, commissioning, and commercial service dates.
+### Potential Risks & Reminders / 潛聯風險與提醒
+Exact site-specific figures, commercial terms, permit conditions, and rollout schedules—such as local water/power allocations in Batam, utility/clean-energy contract details, liquid cooling fluid specifications and rollout milestones, and gas/emissions or AMC thresholds—are marked TBD / 待確認 where not yet confirmed. Moving forward on physical buildouts without checking upstream utility/water headroom or treating cooling, fluid, and commissioning steps as afterthoughts can turn minor bottlenecks into schedule delays or hardware risk.
 
-巴淡島的抗議事件就是最直接的警訊：如果資料中心園區的擴建速度遠超當地民生基礎設施的負荷，企業失去的不只是環保評鑑分數，而是地方社群的信任。抗議一旦爆發，設備進場、試車與商轉時程全都會被迫順延。
-
-By contrast, Google's agreement with Malaysia's state utility TNB illustrates how hyperscalers de-risk the outer loop upfront. Rather than treating grid power as a passive utility hookup, Google converted a major external dependency into a structured, long-term clean energy partnership—securing reliable power aligned with 24/7 carbon-free goals while avoiding zero-sum competition with local residential supply.
-
-反觀 Google 在馬來西亞的做法，則示範了超大規模雲端業者如何「拆彈」。透過直接與馬來西亞國營電力巨頭 TNB 簽署清潔能源協議，Google 實際上是把原本高度不確定的「外部公共資源依賴（External Dependency）」轉化為「結構性長期合作」——不僅確保了穩定且符合 24/7 減碳目標的綠電來源，更避免在電力吃緊時陷入與民生用電零和博弈的輿論風暴。
-
-| Dimension / 維度 | Batam Community Protests / 巴淡島社區抗議 | Google × TNB Clean Energy Deal / Google × 大馬國能協議 | Schneider Electric × Veolia Alliance / 施耐德 × 威立雅結盟 |
-| :--- | :--- | :--- | :--- |
-| Arena / 戰場位置 | Outer Loop (Civic water/power & community) / 外部環境（社區與民生資源） | Outer Loop (National grid & clean energy) / 外部環境（國家電網與綠電架構） | Inner Loop (Data hall liquid cooling & chemistry) / 內部機房（液冷系統與水化學維運） |
-| Core Tension / 核心問題 | Rapid buildouts straining local water and power supply / 算力擴張排擠當地有限水電，引發社區反彈 | High-density compute meeting strict clean power & grid limits / 高密度算力對穩定供電與減碳合規的龐大需求 | Operators buying liquid hardware without fluid chemistry expertise / AI 機櫃轉向液冷後，營運商缺乏流體管理與環保處置能力 |
-| Delivery Takeaway / 交付啟示 | Losing social license stalls critical-path schedules / 喪失「社會許可」將直接卡死上線時程 | Upfront utility partnerships de-risk grid and ESG gates / 前置鎖定長期綠電協議，降低電網與 ESG 風險 | Handover shifts from hardware turn-on to lifecycle fluid SLA / 交付標準從「硬體通電」升級為「全生命週期流體服務」 |
+各場域的具體數字、商業條款、許可條件與推動時程——例如巴淡島在地水電配置細節、公用事業與潔淨能源合作條款、液冷流體規格與推行節點，以及氣體／排放或 AMC 門檻——凡尚未確認者皆標註為待確認 / TBD。若在尚未確認上游水電餘裕前就快速推進現場工程，或把冷卻、流體與調試當成事後補救，容易把小摩擦放大成時程延誤或硬體風險。
 
 ---
 
-## 3. The Inner Loop (Schneider × Veolia): Buying Liquid Hardware Is Easy; Managing Fluid Lifecycles Is Hard / 內部戰場（施耐德 × 威立雅）：買得到液冷硬體，卻管不好「流體的生命週期」
+## 2. Outer Loop: SIJORI Spillover, Power & Civic Resource Tensions / 外環視角：新柔巴外溢、供電與民生資源拉扯
 
-Once external power is secured and closed-loop liquid cooling is deployed to drive down Water Usage Effectiveness (WUE)—relieving pressure on local water supplies—the next challenge moves inside the data hall.
-
-解決了外部電力來源，並透過導入閉環式（Closed-Loop）液冷大幅壓低耗水率（WUE）、減輕對外部水源的依賴後，挑戰緊接著回到資料中心牆內。
-
-With liquid cooling projected to enter more than half of new data center projects by 2030, operators face an uncomfortable capability gap: traditional data center teams know power, networking, and servers, but rarely specialize in water chemistry or industrial waste-fluid compliance.
-
-隨著先進 AI 處理器熱功耗不斷攀升，產業普遍預期到 2030 年，超過一半的新建資料中心都將採用液冷技術。但問題來了：傳統資料中心維運團隊懂電力、懂網路、懂伺服器，卻普遍不懂「水化學」與「工業廢液處置」。
-
-That gap explains why Schneider Electric and Veolia joined forces. In direct-to-chip liquid cooling, filling the loop and powering on pumps is only day one:
-* Galvanic corrosion and elastomer degradation happen when mixed-metal loops (copper/aluminum cold plates, stainless steel manifolds, brass/polymer quick-disconnects) and EPDM/FKM seals face drifting coolant chemistry or depleted corrosion inhibitors under sustained thermal loads, leading to pitting or slow weeping leaks.
-* Micro-channel clogging occurs because high-power GPU cold plates rely on ultra-narrow micro-channels where minor biofouling, mineral scaling, or installation debris can spike differential pressure and trigger thermal throttling.
-* End-of-life environmental compliance requires regulated recovery, purification, and disposal workflows rather than simply draining spent coolants containing inhibitors or glycols.
-
-這正是能源管理巨頭施耐德電機與全球水務環境龍頭威立雅跨界聯姻的深層原因。在液冷時代，冷卻系統不是「把水灌進去、通電會轉」就沒事了：
-* 多金屬電偶腐蝕與材料老化：冷板（Copper/Aluminum）、不鏽鋼管路與快拆接頭（QDC）的密封圈（如 EPDM/FKM）若與冷卻液化學特性不匹配，或緩蝕劑隨高溫消耗殆盡，就會引發點蝕與微滲漏（Weeping）。
-* 微通道（Micro-channel）堵塞風險：高密度 GPU 冷板的流道極為狹窄，一點點生物膜、水垢或施工殘留微粒，就足以讓局部壓差飆升、晶片過熱降頻甚至損毀。
-* 全生命週期的環保合規：含有緩蝕劑或乙二醇的冷卻液在劣化汰換時，無法像普通自來水一樣直接排放，必須經過專業的淨化、回收與法規處置。
-
-By pairing Schneider's cooling hardware and digital monitoring with Veolia's water treatment, corrosion control, and fluid disposal services, the alliance marks a clear industry shift: data center competitiveness is moving from one-off CapEx hardware sales to continuous lifecycle fluid operations.
-
-施耐德提供冷卻硬體與數位監控軟體，威立雅補上水質監測、腐蝕抑制與廢液處理的環境服務，兩者合體宣告了一件事：未來的資料中心競爭，已經從「一次性硬體買賣」，轉向「全生命週期的流體維運服務（Lifecycle Fluid Management）」。
+* **Civic Water & Power Strain:** In Batam, data center growth alongside local water and power constraints highlights how infrastructure expansion can collide with community needs and public resource capacity.
+* **民生水電承壓：** 在巴淡島，資料中心擴張疊加在地水電限制，凸顯基礎設施成長可能與社區需求及公共資源承載力產生拉扯。
+* **Utility & Clean Energy Alignment:** Across the region—such as clean energy partnerships with utilities in Malaysia and grid/regulatory constraints in Singapore—securing power and decarbonization pathways early helps reduce external supply uncertainty.
+* **公用事業與潔淨能源對齊：** 放眼區域動態——例如與馬來西亞電力業者的潔淨能源合作，以及新加坡在供電與監管上的考驗——及早對齊供電與減碳路徑，有助於降低外部供應的不確定性。
 
 ---
 
-## 4. Three Practical Takeaways for Infrastructure TPMs / 給基礎設施 TPM 的 3 個實戰提醒
+## 3. Inner Loop: Liquid Cooling, Fluid Lifecycle & Coupled Engineering / 內環視角：液冷、流體生命週期與耦合工程
 
-To navigate both external resource boundaries and internal fluid complexity, infrastructure delivery teams should push governance upstream:
-* Start utility and water gates ahead of hardware procurement by initiating clean energy PPAs, grid interconnection studies, and closed-loop water-conservation designs before rack purchase orders, alongside early civic infrastructure impact reviews.
-* Write fluid chemistry into commissioning acceptance criteria so handover goes beyond temperature and flow checks to verify chemical loop flushing, conductivity/pH/inhibitor baselines, and automated leak-isolation valve triggers.
-* Build cross-domain SLA governance across IT, MEP, utilities, and environmental engineering so equipment vendors and water-treatment specialists operate under unified SLAs from day one.
+* **Cooling & Fluid Discipline:** As high-density AI racks push toward liquid cooling, managing fluid chemistry, corrosion/fouling control, pressure drop ($\Delta P$), leak detection, and end-of-life fluid handling is as critical as thermal transfer itself.
+* **冷卻與流體紀律：** 隨著高密度 AI 機櫃往液冷靠攏，管理冷卻液化學特性、防腐蝕／防結垢、壓差（$\Delta P$）、漏液偵測與汰換後流體處置，與散熱本身同樣關鍵。
+* **Coupled Air, Emissions & Delivery Gates:** Pairing particulate/gas-phase air quality and emissions compliance with factory pre-integration, optical cleanliness, and realistic commissioning/handover gates keeps physical and operational constraints from colliding late in the project.
+* **氣體、排放與交付關卡耦合：** 把微粒／氣相空氣品質與排放合規，連同工廠預整合、光纖潔淨度與務實的調試／交接門檻一起檢核，能避免物理與營運限制在專案後段才互相卡關。
 
-面對這場橫跨「外部水電紅線」與「內部流體工程」的雙重考驗，大型基礎設施專案交付團隊（TPM）需要把治理邊界再往前推一步：
-* 前期選址與架構（Upstream）比採購更關鍵：在東南亞新興樞紐建置算力，綠電購電協議（PPA）、電網併網評估與閉環節水設計，必須比機櫃採購更早啟動；同時需將社區基礎設施承載力納入早期風險清單。
-* 驗收標準（Acceptance Criteria）必須納入「水化學基線」：液冷系統的調試（Commissioning）不能只測出風溫度與流量，必須把管路化學清洗、電導度與 pH 值基準、緩蝕劑濃度，以及漏液感測器連動自動隔離閥測試寫進交付門檻。
-* 建立跨界 SLA 治理框架：未來的資料中心營運不再是純 IT 或純傳統機電（MEP）的事，TPM 必須提早把「能源供應商、冷卻設備商、水化學與環保服務商」拉進同一個責任矩陣與維運合約中，確保系統上線後具備長期的化學監測與資源循環韌性。
+---
+
+## 4. TPM Takeaways & Verification Checks / TPM 實戰重點與查核項目
+
+* **Check Upstream Constraints Early:** Verify power, clean energy, water/cooling capacity, permitting, and community/stakeholder impacts before locking downstream delivery dates.
+* **提早檢核上游限制：** 在鎖定下游交付時程前，先確認供電、潔淨能源、水資源／冷卻容量、許可條件與利害關係人影響。
+* **Verify Before Handover:** Confirm leak/pressure checks, fluid/air/telemetry baselines, optical/hardware readiness, and site safety/EHS compliance rather than relying on assumptions.
+* **交接前先驗收：** 確認保壓測漏、流體／空氣／遙測基線、光學與硬體就緒度，以及現場工安／EHS 合規，不靠猜測放行。
+
+---
+
+## 5. References & Notebook Sources / 參考資料與筆記來源
+
+* **External Reference Links Recorded in Notebook Sources / 筆記本來源中記錄的外部參考連結:**
+  * Seoul Economic Daily — *"Move Over, Nvidia": Google TPU vs. Amazon Trainium Takes Shape* (Dec 7, 2026): https://en.sedaily.com/world/2026/12/07/move-over-nvidia-google-tpu-vs-amazon-trainium-takes-shape
+  * Open Compute Project (OCP) — *GW Scale Open AIDC Blueprint White Paper*: https://www.opencompute.org/wp-content/uploads/2026/08/db1acbf3790c21024acc84061180b846932d5a02.pdf
+  * Data Center Knowledge — *4 Common Direct-to-Chip Cooling Challenges and How to Solve Them* (Sep 23, 2026): https://www.datacenterknowledge.com/infrastructure/4-common-direct-to-chip-cooling-challenges-and-how-to-solve-them
+  * Schneider Electric — *Managing direct liquid cooling deployment risks in AI data centres*: https://www.se.com/za/en/about-us/newsroom/news/press-releases/Managing-direct-liquid-cooling-deployment-risks-in-AI-data-centres-6a671e64bab15244eb0d0025/
+  * LINK-PP — *How to Clean Fiber Optic Connectors: Step-by-Step Guide* (Mar 20, 2026): https://www.l-p.com/blog/knowledge-center/how-to-clean-fiber-optic-connectors.htm
+  * Free Malaysia Today (FMT) — *Malaysia's data centre projects may be hit by US reshoring plan* (Dec 4, 2026): https://www.freemalaysiatoday.com/category/highlight/2026/12/04/malaysia-s-data-centre-projects-may-be-hit-by-us-reshoring-plan
+  * eWEEK — *Google Explores 24/7 Clean Power for Malaysia Data Centers* (Dec 4, 2026): https://www.eweek.com/news/google-malaysia-apac-data-centers-clean-power/
+  * ET Datacenters — *Power and regulation risks challenge Singapore AI infrastructure deployment* (Dec 5, 2026): https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/power-and-regulation-risks-challenge-singapore-ai-infrastructure-deployment/136441676
+  * The Business Times / Reuters — *New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing* (Dec 4, 2026): https://www.businesstimes.com.sg/international/global/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data
+  * Thrive in Chaos — *TIC DAILY PULSE | DECEMBER 4, 2026*: https://thriveinchaos.ai/blog/tic-daily-pulse-december-4-2026
+  * WSJ: https://cn.wsj.com/articles/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-919e1bc9
+  * Nikkei Asia: https://asia.nikkei.com/business/technology/tech-asia/nvidia-s-ai-supply-chain-stretched-to-limit-by-latest-us-export-controls
+  * NVIDIA Newsroom: https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs[cite: 2, 3, 4, 5, 6]
